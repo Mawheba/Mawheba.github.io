@@ -73,7 +73,7 @@ An AI-powered system designed to generate concise summaries from video content u
 
 Technologies: Python, Deep Learning, NLP, Computer Vision.
 
-## 🎓 Education
+##  Education
 
 **Bachelor of Technology – Artificial Intelligence & Data Science**
 
@@ -102,7 +102,7 @@ Tamil Nadu State Board | 2021
 
 English | Tamil | Hindi | Urdu
 
-## 📫 Let's Connect
+##  Let's Connect
 
 - **GitHub:** [Mawheba](https://github.com/Mawheba)
 - **LinkedIn:** [Connect with me](https://www.linkedin.com/in/mawheba-thahir-hussain-7a075129b)
